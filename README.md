@@ -1,4 +1,4 @@
-<!-- profile cards updated: 2026-12-16 -->
+<!-- profile cards updated: 2026-12-17 -->
 <!-- Cards: python3 tools/generate_profile_cards.py && python3 tools/render_cards.py -->
 
 <div align="center">
